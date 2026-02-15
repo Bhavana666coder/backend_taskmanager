@@ -1,0 +1,23 @@
+{
+  "name": "backend_taskmanager",
+  "version": "1.0.0",
+  "description": "Backend for My List Todo App (memory-based, no MongoDB)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "todo",
+    "backend",
+    "express",
+    "memory"
+  ],
+  "author": "Bhavana",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "uuid": "^9.0.1"
+  }
+}
